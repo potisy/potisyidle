@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://potisy.pages.dev/"><img src="logo.png" width="160" alt="Potisyidle"></a>
+<a href="https://potisy.com/"><img src="logo.png" width="160" alt="Potisyidle"></a>
 
 # Potisyidle
 
@@ -9,6 +9,6 @@ Several accounts of the same game in a single window, for Windows.
 
 **[Baixar para Windows · Download for Windows](https://github.com/potisy/potisyidle/releases/latest/download/potisyidle-setup.exe)**
 
-**[Site oficial · Official website](https://potisy.pages.dev/)**
+**[Site oficial · Official website](https://potisy.com/)**
 
 </div>
